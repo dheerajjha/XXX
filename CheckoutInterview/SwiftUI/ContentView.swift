@@ -7,6 +7,9 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        CheckoutView()
+        NavigationStack {
+            CheckoutView(viewModel: CheckoutViewModel(service: CheckoutServiceAsync()))
+                .navigationTitle("Checkout")
+        }
     }
 }
